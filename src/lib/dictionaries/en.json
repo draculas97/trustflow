@@ -1,0 +1,52 @@
+
+{
+    "portalDashboard": {
+        "title": "My Data Portal",
+        "description": "Welcome, Data Principal. Here's an overview of your consents.",
+        "passportCard": {
+            "title": "Universal Consent Passport",
+            "description": "Your portable consent profile. Manage once, apply everywhere.",
+            "button": "Manage Passport"
+        },
+        "consentsCard": {
+            "title": "View My Consents",
+            "description": "See and manage all your active data consents in one place."
+        },
+        "requestsCard": {
+            "title": "Data Requests",
+            "description": "Request to access, edit, or delete your data from any service."
+        },
+        "grievanceCard": {
+            "title": "File a Grievance",
+            "description": "Report an issue if you believe your data rights were violated."
+        },
+        "summaryCard": {
+            "title": "Active Consent Summary",
+            "description": "A quick look at services you've shared data with.",
+            "table": {
+                "business": "Business / Service",
+                "status": "Status",
+                "description": "Description",
+                "actions": "Actions",
+                "manage": "Manage"
+            }
+        },
+        "aiCard": {
+            "title": "AI-Powered Insights",
+            "suggestionTitle": "AI-Powered Suggestion",
+            "suggestionText": "You haven't reviewed your settings for 'Beta Corp' in over 6 months. We suggest revoking 'Location Services' as you rarely use it.",
+            "suggestionButton": "Take me there",
+            "goalTitle": "Weekly Goal",
+            "goalText": "Review 2 more consent settings this week to earn a badge!"
+        },
+        "rightsCard": {
+            "title": "Know Your Rights",
+            "description": "As a Data Principal, you have control.",
+            "consentTitle": "Right to Consent",
+            "consentText": "You must agree before your data is used. You can say no or change your mind.",
+            "accessTitle": "Right to Access",
+            "accessText": "You can ask any company what data they hold about you.",
+            "learnMore": "Learn More"
+        }
+    }
+}

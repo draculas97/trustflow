@@ -1,0 +1,24 @@
+
+{
+    "portalDashboard": {
+        "title": "私のデータポータル",
+        "description": "ようこそ、データプリンシパル。これがあなたの同意の概要です。",
+        "passportCard": {
+            "title": "ユニバーサル同意パスポート",
+            "description": "あなたのポータブルな同意プロファイル。一度管理すれば、どこでも適用できます。",
+            "button": "パスポートを管理"
+        },
+        "consentsCard": {
+            "title": "私の同意を表示",
+            "description": "すべてのアクティブなデータ同意を1か所で表示および管理します。"
+        },
+        "requestsCard": {
+            "title": "データリクエスト",
+            "description": "どのサービスからでもデータのアクセス、編集、削除をリクエストできます。"
+        },
+        "grievanceCard": {
+            "title": "苦情を申し立てる",
+            "description": "データ権が侵害されたと思われる場合は、問題を報告してください。"
+        }
+    }
+}

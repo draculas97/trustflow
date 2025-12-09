@@ -1,0 +1,24 @@
+
+{
+    "portalDashboard": {
+        "title": "Meu Portal de Dados",
+        "description": "Bem-vindo, Principal de Dados. Aqui está uma visão geral dos seus consentimentos.",
+        "passportCard": {
+            "title": "Passaporte de Consentimento Universal",
+            "description": "Seu perfil de consentimento portátil. Gerencie uma vez, aplique em todos os lugares.",
+            "button": "Gerenciar Passaporte"
+        },
+        "consentsCard": {
+            "title": "Ver Meus Consentimentos",
+            "description": "Veja e gerencie todos os seus consentimentos de dados ativos em um só lugar."
+        },
+        "requestsCard": {
+            "title": "Solicitações de Dados",
+            "description": "Solicite acesso, edição ou exclusão de seus dados de qualquer serviço."
+        },
+        "grievanceCard": {
+            "title": "Apresentar uma Reclamação",
+            "description": "Relate um problema se acreditar que seus direitos de dados foram violados."
+        }
+    }
+}

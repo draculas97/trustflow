@@ -1,0 +1,24 @@
+
+{
+    "portalDashboard": {
+        "title": "我的数据门户",
+        "description": "欢迎，数据主体。这是您的同意概览。",
+        "passportCard": {
+            "title": "通用同意护照",
+            "description": "您的便携式同意个人资料。一次管理，处处适用。",
+            "button": "管理护照"
+        },
+        "consentsCard": {
+            "title": "查看我的同意",
+            "description": "在一个地方查看和管理您所有的有效数据同意。"
+        },
+        "requestsCard": {
+            "title": "数据请求",
+            "description": "请求从任何服务访问、编辑或删除您的数据。"
+        },
+        "grievanceCard": {
+            "title": "提出申诉",
+            "description": "如果您认为您的数据权利受到侵犯，请报告问题。"
+        }
+    }
+}

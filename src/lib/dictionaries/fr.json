@@ -1,0 +1,52 @@
+
+{
+    "portalDashboard": {
+        "title": "Mon Portail de Données",
+        "description": "Bienvenue, Principal des Données. Voici un aperçu de vos consentements.",
+        "passportCard": {
+            "title": "Passeport de Consentement Universel",
+            "description": "Votre profil de consentement portable. Gérez une fois, appliquez partout.",
+            "button": "Gérer le Passeport"
+        },
+        "consentsCard": {
+            "title": "Voir Mes Consentements",
+            "description": "Visualisez et gérez tous vos consentements de données actifs en un seul endroit."
+        },
+        "requestsCard": {
+            "title": "Demandes de Données",
+            "description": "Demandez à accéder, modifier ou supprimer vos données de n'importe quel service."
+        },
+        "grievanceCard": {
+            "title": "Déposer une Plainte",
+            "description": "Signalez un problème si vous pensez que vos droits en matière de données ont été violés."
+        },
+        "summaryCard": {
+            "title": "Résumé des Consentements Actifs",
+            "description": "Un aperçu rapide des services avec lesquels vous avez partagé des données.",
+            "table": {
+                "business": "Entreprise / Service",
+                "status": "Statut",
+                "description": "La description",
+                "actions": "Actions",
+                "manage": "Gérer"
+            }
+        },
+        "aiCard": {
+            "title": "Aperçus basés sur l'IA",
+            "suggestionTitle": "Suggestion basée sur l'IA",
+            "suggestionText": "Vous n'avez pas examiné vos paramètres pour 'Beta Corp' depuis plus de 6 mois. Nous vous suggérons de révoquer les 'Services de localisation' car vous les utilisez rarement.",
+            "suggestionButton": "M'y emmener",
+            "goalTitle": "Objectif Hebdomadaire",
+            "goalText": "Examinez 2 autres paramètres de consentement cette semaine pour gagner un badge!"
+        },
+        "rightsCard": {
+            "title": "Connaissez Vos Droits",
+            "description": "En tant que Principal des Données, vous avez le contrôle.",
+            "consentTitle": "Droit au Consentement",
+            "consentText": "Vous devez donner votre accord avant que vos données ne soient utilisées. Vous pouvez dire non ou changer d'avis.",
+            "accessTitle": "Droit d'Accès",
+            "accessText": "Vous pouvez demander à n'importe quelle entreprise quelles données elle détient sur vous.",
+            "learnMore": "Apprendre encore plus"
+        }
+    }
+}

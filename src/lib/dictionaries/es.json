@@ -1,0 +1,52 @@
+
+{
+    "portalDashboard": {
+        "title": "Mi Portal de Datos",
+        "description": "Bienvenido, Principal de Datos. Aquí tiene un resumen de sus consentimientos.",
+        "passportCard": {
+            "title": "Pasaporte de Consentimiento Universal",
+            "description": "Su perfil de consentimiento portátil. Gestione una vez, aplique en todas partes.",
+            "button": "Gestionar Pasaporte"
+        },
+        "consentsCard": {
+            "title": "Ver Mis Consentimientos",
+            "description": "Vea y gestione todos sus consentimientos de datos activos en un solo lugar."
+        },
+        "requestsCard": {
+            "title": "Solicitudes de Datos",
+            "description": "Solicite acceder, editar o eliminar sus datos de cualquier servicio."
+        },
+        "grievanceCard": {
+            "title": "Presentar una Queja",
+            "description": "Informe de un problema si cree que sus derechos de datos han sido violados."
+        },
+        "summaryCard": {
+            "title": "Resumen de Consentimientos Activos",
+            "description": "Un vistazo rápido a los servicios con los que ha compartido datos.",
+            "table": {
+                "business": "Empresa / Servicio",
+                "status": "Estado",
+                "description": "Descripción",
+                "actions": "Acciones",
+                "manage": "Gestionar"
+            }
+        },
+        "aiCard": {
+            "title": "Perspectivas Impulsadas por IA",
+            "suggestionTitle": "Sugerencia Impulsada por IA",
+            "suggestionText": "No ha revisado su configuración para 'Beta Corp' en más de 6 meses. Sugerimos revocar los 'Servicios de Ubicación', ya que rara vez los utiliza.",
+            "suggestionButton": "Llévame allí",
+            "goalTitle": "Objetivo Semanal",
+            "goalText": "¡Revise 2 configuraciones de consentimiento más esta semana para ganar una insignia!"
+        },
+        "rightsCard": {
+            "title": "Conozca Sus Derechos",
+            "description": "Como Principal de Datos, usted tiene el control.",
+            "consentTitle": "Derecho al Consentimiento",
+            "consentText": "Debe dar su consentimiento antes de que se utilicen sus datos. Puede decir no o cambiar de opinión.",
+            "accessTitle": "Derecho de Acceso",
+            "accessText": "Puede preguntar a cualquier empresa qué datos tienen sobre usted.",
+            "learnMore": "Aprende más"
+        }
+    }
+}

@@ -1,0 +1,52 @@
+
+{
+    "portalDashboard": {
+        "title": "Mein Datenportal",
+        "description": "Willkommen, Datenprinzipal. Hier ist eine Übersicht Ihrer Einwilligungen.",
+        "passportCard": {
+            "title": "Universeller Einwilligungspass",
+            "description": "Ihr portables Einwilligungsprofil. Einmal verwalten, überall anwenden.",
+            "button": "Pass verwalten"
+        },
+        "consentsCard": {
+            "title": "Meine Einwilligungen ansehen",
+            "description": "Sehen und verwalten Sie alle Ihre aktiven Dateneinwilligungen an einem Ort."
+        },
+        "requestsCard": {
+            "title": "Datenanfragen",
+            "description": "Fordern Sie den Zugriff, die Bearbeitung oder die Löschung Ihrer Daten von jedem Dienst an."
+        },
+        "grievanceCard": {
+            "title": "Beschwerde einreichen",
+            "description": "Melden Sie ein Problem, wenn Sie glauben, dass Ihre Datenrechte verletzt wurden."
+        },
+        "summaryCard": {
+            "title": "Zusammenfassung der aktiven Einwilligungen",
+            "description": "Ein schneller Überblick über Dienste, mit denen Sie Daten geteilt haben.",
+            "table": {
+                "business": "Unternehmen / Dienst",
+                "status": "Status",
+                "description": "Beschreibung",
+                "actions": "Aktionen",
+                "manage": "Verwalten"
+            }
+        },
+        "aiCard": {
+            "title": "KI-gestützte Einblicke",
+            "suggestionTitle": "KI-Vorschlag",
+            "suggestionText": "Sie haben Ihre Einstellungen für 'Beta Corp' seit über 6 Monaten nicht überprüft. Wir empfehlen, die 'Standortdienste' zu widerrufen, da Sie sie selten nutzen.",
+            "suggestionButton": "Bring mich dorthin",
+            "goalTitle": "Wöchentliches Ziel",
+            "goalText": "Überprüfen Sie diese Woche 2 weitere Einwilligungseinstellungen, um ein Abzeichen zu erhalten!"
+        },
+        "rightsCard": {
+            "title": "Kennen Sie Ihre Rechte",
+            "description": "Als Datenprinzipal haben Sie die Kontrolle.",
+            "consentTitle": "Recht auf Einwilligung",
+            "consentText": "Sie müssen zustimmen, bevor Ihre Daten verwendet werden. Sie können nein sagen oder Ihre Meinung ändern.",
+            "accessTitle": "Recht auf Auskunft",
+            "accessText": "Sie können jedes Unternehmen fragen, welche Daten es über Sie gespeichert hat.",
+            "learnMore": "Mehr erfahren"
+        }
+    }
+}
