@@ -9,10 +9,12 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@
 import { Textarea } from '@/components/ui/textarea';
 import { useToast } from '@/hooks/use-toast';
 import { analyzeAppCode, type AnalyzeAppCodeOutput } from '@/ai/flows/analyze-app-code';
-import { Bot, Loader2, FileText, ListChecks, Save, Check, Copy } from 'lucide-react';
+import { Bot, Loader2, FileText, ListChecks, Save, Check, Copy, Eye, Code } from 'lucide-react';
 import * as React from 'react';
 import { addAppAnalysis } from '@/services/data';
 import { Input } from '@/components/ui/input';
+import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
+import { Badge } from '@/components/ui/badge';
 
 export default function AiAnalyzerPage() {
     const { toast } = useToast();
@@ -157,33 +159,78 @@ export default function AiAnalyzerPage() {
                                 </div>
                             )}
                             {result && (
-                                <div className="space-y-6">
-                                    <div>
-                                        <h3 className="font-semibold flex items-center gap-2 mb-2"><ListChecks className="text-primary"/> Data Fields Requiring Consent</h3>
-                                        {result.dataFieldsRequiringConsent.length > 0 ? (
-                                            <div className="flex flex-wrap gap-2">
-                                                {result.dataFieldsRequiringConsent.map((field) => (
-                                                    <span key={field} className="bg-muted px-3 py-1 rounded-full text-sm font-mono">{field}</span>
-                                                ))}
-                                            </div>
-                                        ) : (
-                                            <p className="text-sm text-muted-foreground">No specific fields requiring consent were automatically identified. Please review manually.</p>
-                                        )}
-                                    </div>
-                                    <div>
-                                        <h3 className="font-semibold flex items-center gap-2 mb-2"><FileText className="text-primary"/> Recommended Legal Policies</h3>
-                                        <div className="p-3 bg-muted rounded-lg text-sm text-muted-foreground whitespace-pre-wrap">{result.legalPolicies}</div>
-                                    </div>
-                                    <div>
-                                        <div className="flex items-center justify-between mb-2">
-                                            <h3 className="font-semibold flex items-center gap-2">Generated Consent Pop-up Code</h3>
-                                            <Button variant="ghost" size="sm" onClick={handleCopyCode}><Copy className="mr-2 h-4 w-4" /> Copy Code</Button>
-                                        </div>
-                                        <div className="bg-muted p-4 rounded-lg">
-                                            <pre className="text-xs whitespace-pre-wrap">{result.consentPopUpCode}</pre>
-                                        </div>
-                                    </div>
-                                </div>
+                               <Tabs defaultValue="preview" className="w-full">
+                                    <TabsList className="grid w-full grid-cols-4">
+                                        <TabsTrigger value="preview"><Eye className="mr-2 h-4 w-4"/>Preview</TabsTrigger>
+                                        <TabsTrigger value="code"><Code className="mr-2 h-4 w-4"/>Pop-up Code</TabsTrigger>
+                                        <TabsTrigger value="fields"><ListChecks className="mr-2 h-4 w-4"/>Data Fields</TabsTrigger>
+                                        <TabsTrigger value="policies"><FileText className="mr-2 h-4 w-4"/>Legal Policies</TabsTrigger>
+                                    </TabsList>
+                                    <TabsContent value="preview" className="mt-4">
+                                        <Card>
+                                            <CardHeader>
+                                                <CardTitle>Live Preview</CardTitle>
+                                                <CardDescription>This is a sandboxed preview of the generated consent pop-up.</CardDescription>
+                                            </CardHeader>
+                                            <CardContent>
+                                                <div className="relative w-full h-80 bg-muted rounded-lg overflow-hidden border">
+                                                     <iframe
+                                                        srcDoc={result.consentPopUpCode}
+                                                        className="w-full h-full"
+                                                        title="Consent Pop-up Preview"
+                                                        sandbox="allow-scripts"
+                                                    />
+                                                </div>
+                                            </CardContent>
+                                        </Card>
+                                    </TabsContent>
+                                    <TabsContent value="code" className="mt-4">
+                                         <Card>
+                                            <CardHeader className="flex-row justify-between items-center">
+                                                <div>
+                                                    <CardTitle>Consent Pop-up Code</CardTitle>
+                                                    <CardDescription>Embed this HTML in your application.</CardDescription>
+                                                </div>
+                                                 <Button variant="ghost" size="sm" onClick={handleCopyCode}><Copy className="mr-2 h-4 w-4" /> Copy Code</Button>
+                                            </CardHeader>
+                                            <CardContent>
+                                                <div className="bg-muted p-4 rounded-lg max-h-96 overflow-auto">
+                                                    <pre className="text-xs whitespace-pre-wrap">{result.consentPopUpCode}</pre>
+                                                </div>
+                                            </CardContent>
+                                        </Card>
+                                    </TabsContent>
+                                    <TabsContent value="fields" className="mt-4">
+                                         <Card>
+                                            <CardHeader>
+                                                <CardTitle>Data Fields Requiring Consent</CardTitle>
+                                                <CardDescription>The AI identified these data fields in your code as requiring user consent.</CardDescription>
+                                            </CardHeader>
+                                            <CardContent>
+                                                {result.dataFieldsRequiringConsent.length > 0 ? (
+                                                    <div className="flex flex-wrap gap-2">
+                                                        {result.dataFieldsRequiringConsent.map((field) => (
+                                                            <Badge key={field} variant="secondary" className="font-mono">{field}</Badge>
+                                                        ))}
+                                                    </div>
+                                                ) : (
+                                                    <p className="text-sm text-muted-foreground">No specific fields requiring consent were automatically identified. Please review manually.</p>
+                                                )}
+                                            </CardContent>
+                                        </Card>
+                                    </TabsContent>
+                                    <TabsContent value="policies" className="mt-4">
+                                        <Card>
+                                            <CardHeader>
+                                                <CardTitle>Recommended Legal Policies</CardTitle>
+                                                <CardDescription>These are the legal texts the AI recommends based on your app type.</CardDescription>
+                                            </CardHeader>
+                                            <CardContent>
+                                                <div className="p-4 bg-muted rounded-lg text-sm whitespace-pre-wrap max-h-96 overflow-auto">{result.legalPolicies}</div>
+                                            </CardContent>
+                                        </Card>
+                                    </TabsContent>
+                               </Tabs>
                             )}
                         </CardContent>
                     </Card>
